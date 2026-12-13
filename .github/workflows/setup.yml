@@ -66,6 +66,8 @@ jobs:
           command: "site"
         env:
           GH_PAT: ${{ github.token }}
+      - name: Prepare the chart and installed app for GitHub Pages
+        run: python3 .github/prepare-pages.py site/status-page/__sapper__/export
       - name: Upload the status site
         uses: actions/upload-pages-artifact@v5
         with:
