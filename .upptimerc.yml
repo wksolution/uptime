@@ -10,7 +10,6 @@ sites:
     icon: https://checkyourdraft.com/checkyourdraft/favicon.ico
     url: https://api.checkyourdraft.com/health
   - name: WK Solutions
-    icon: https://wksolutions.de/favicon.ico
     url: https://wksolutions.de/
   - name: Swipe Photos App
     icon: https://www.swipephotos.com/favicon.ico
@@ -87,6 +86,7 @@ status-website:
   # domain (`cname`) — use `baseUrl` matching the repo name instead.
   baseUrl: /uptime
   favicon: https://wksolution.github.io/uptime/logo-192.png
+  faviconSvg: https://raw.githubusercontent.com/wksolution/uptime/master/assets/upptime-icon.svg
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
   name: Jan Philip Wahle and Lars Kaesberg — Status
   introTitle: "**Status page** for services maintained by Jan Philip Wahle and Lars Kaesberg."
