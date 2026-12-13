@@ -4,53 +4,75 @@ repo: uptime # The name of this repository
 
 sites:
   - name: Check Your Draft
+    icon: https://checkyourdraft.com/checkyourdraft/favicon.ico
     url: https://checkyourdraft.com/
   - name: Check Your Draft API
+    icon: https://checkyourdraft.com/checkyourdraft/favicon.ico
     url: https://api.checkyourdraft.com/health
   - name: WK Solutions
+    icon: https://wksolutions.de/favicon.ico
     url: https://wksolutions.de/
   - name: Swipe Photos App
+    icon: https://www.swipephotos.com/favicon.ico
     url: https://www.swipephotos.com/
   - name: Dejavue
+    icon: https://dejavue.app/favicon-96x96.png
     url: https://dejavue.app/
   - name: Bloatless
+    icon: https://bloatless.app/assets/favicon.png
     url: https://www.bloatless.app/
   - name: Conference Deadlines
+    icon: https://www.conferencedeadlines.com/favicon.ico
     url: https://www.conferencedeadlines.com/
   - name: AI Cards
+    icon: https://ai-cards.org/favicon-96x96.png
     url: https://ai-cards.org/
   - name: CiteAssist
+    icon: https://citeassist.uni-goettingen.de/favicon-96x96.png
     url: https://citeassist.uni-goettingen.de/
   - name: Apple Mail AI Plugin
+    icon: https://jpwahle.github.io/apple-mail-ai-plugin/logo-light.png
     url: https://jpwahle.github.io/apple-mail-ai-plugin/
   - name: Discord Emailbot
-    url: https://emailbotstats.larskaesberg.de
+    icon: https://getemailverified.com/assets/favicon-32x32.png
+    url: https://stats.getemailverified.com/stats/current
     expectedStatusCodes:
       - 200
-      - 404
   - name: AI Mensa App
+    icon: https://mensa.larskaesberg.de/favicon.svg
     url: https://mensa.larskaesberg.de
   - name: SupplementPrice
+    icon: https://www.supplementprice.app/icon
     url: https://supplementprice.app/
   - name: Printer Cartridge Prices
+    icon: https://www.printercartridgeprices.com/icon
     url: https://printercartridgeprices.com/
   - name: Power Bank Price
+    icon: https://www.powerbankprice.com/icon
     url: https://powerbankprice.com/
   - name: Memory Prices
+    icon: https://www.memoryprices.app/icon
     url: https://memoryprices.app/
   - name: Solar Panel Prices
+    icon: https://www.solarpanelprices.app/icon
     url: https://solarpanelprices.app/
   - name: Coffee Prices
+    icon: https://www.coffeeprices.app/icon
     url: https://coffeeprices.app/
   - name: Pet Food Prices
+    icon: https://www.petfoodprices.app/icon
     url: https://petfoodprices.app/
   - name: Razor Blade Prices
+    icon: https://www.razorbladeprices.com/icon
     url: https://razorbladeprices.com/
   - name: Contact Lens Price
+    icon: https://www.contactlensprice.com/icon
     url: https://contactlensprice.com/
   - name: OfficeSquats
+    icon: https://officesquats.app/assets/logo-32.png
     url: https://officesquats.app/
   - name: Clearing
+    icon: https://useclearing.com/icon.svg
     url: https://useclearing.com/
 
 # Downtime notifications: Upptime opens a GitHub issue when a site goes down
@@ -64,13 +86,14 @@ status-website:
   # Hosted on GitHub Pages at https://wksolution.github.io/uptime/, so no custom
   # domain (`cname`) — use `baseUrl` matching the repo name instead.
   baseUrl: /uptime
+  favicon: https://wksolution.github.io/uptime/logo-192.png
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
   name: Jan Philip Wahle and Lars Kaesberg — Status
   introTitle: "**Status page** for services maintained by Jan Philip Wahle and Lars Kaesberg."
   introMessage: Real-time uptime and response-time data for services we maintain, powered by [Upptime](https://github.com/upptime/upptime) and hosted entirely on GitHub Actions, Issues, and Pages.
   navbar:
     - title: Status
-      href: /
+      href: https://wksolution.github.io/uptime/
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
 
