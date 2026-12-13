@@ -1,5 +1,5 @@
 # Change these first
-owner: jpwahle # Your GitHub organization or username, where this repository lives
+owner: wksolution # Your GitHub organization or username, where this repository lives
 repo: uptime # The name of this repository
 
 sites:
@@ -61,10 +61,9 @@ assignees:
   - lkaesberg
 
 status-website:
-  # Hosted on GitHub Pages at https://jpwahle.github.io/uptime/, so no custom
+  # Hosted on GitHub Pages at https://wksolution.github.io/uptime/, so no custom
   # domain (`cname`) — use `baseUrl` matching the repo name instead.
   baseUrl: /uptime
-  cname: jpwahle.github.io
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
   name: Jan Philip Wahle and Lars Kaesberg — Status
   introTitle: "**Status page** for services maintained by Jan Philip Wahle and Lars Kaesberg."
