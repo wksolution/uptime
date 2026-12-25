@@ -76,6 +76,9 @@ sites:
   - name: Loipenradar
     icon: https://loipenradar.com/assets/icon-d3af04ae.png
     url: https://loipenradar.com/
+  - name: Arvaplan
+    icon: https://arvaplan.com/icon.svg
+    url: https://arvaplan.com/
 
 # Downtime notifications: Upptime opens a GitHub issue when a site goes down
 # and assigns it to these users. GitHub then emails each assignee at the
