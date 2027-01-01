@@ -72,5 +72,7 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: site/status-page/__sapper__/export/
+      - name: Wait until GitHub lists the upload
+        run: sleep 10
       - name: Publish the status site
         uses: actions/deploy-pages@v5
